@@ -1,0 +1,12 @@
+# Env / secrets
+.env
+.env.*
+*.key
+*.pem
+secrets.toml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
